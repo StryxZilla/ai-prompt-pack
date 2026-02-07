@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Prompt Pack — 25 Ready-to-Use Prompts</title>
+    <meta name="description" content="Stop writing prompts from scratch. Get 25 plug-and-play system prompts for ChatGPT, Claude, and any AI assistant.">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            background: linear-gradient(135deg, #0f0f1a 0%, #1a1a2e 50%, #16213e 100%);
+            color: #e0e0e0;
+            min-height: 100vh;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        
+        header {
+            text-align: center;
+            padding: 60px 0 40px;
+        }
+        
+        .badge {
+            display: inline-block;
+            background: rgba(99, 102, 241, 0.2);
+            color: #818cf8;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            margin-bottom: 20px;
+            border: 1px solid rgba(99, 102, 241, 0.3);
+        }
+        
+        h1 {
+            font-size: 2.8rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            background: linear-gradient(135deg, #60a5fa, #a78bfa);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .subtitle {
+            font-size: 1.25rem;
+            color: #a0a0a0;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .hero-stat {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin-top: 40px;
+            flex-wrap: wrap;
+        }
+        
+        .stat {
+            text-align: center;
+        }
+        
+        .stat-number {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #60a5fa;
+        }
+        
+        .stat-label {
+            font-size: 0.9rem;
+            color: #888;
+        }
+        
+        .section {
+            margin: 60px 0;
+        }
+        
+        h2 {
+            font-size: 1.5rem;
+            margin-bottom: 24px;
+            color: #fff;
+        }
+        
+        .problem {
+            background: rgba(239, 68, 68, 0.1);
+            border-left: 3px solid #ef4444;
+            padding: 20px;
+            border-radius: 0 8px 8px 0;
+            margin-bottom: 30px;
+        }
+        
+        .problem p {
+            color: #fca5a5;
+        }
+        
+        .categories {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 16px;
+            margin-top: 24px;
+        }
+        
+        .category {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 20px;
+            border-radius: 12px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .category-icon {
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+        }
+        
+        .category h3 {
+            color: #fff;
+            font-size: 1rem;
+            margin-bottom: 8px;
+        }
+        
+        .category p {
+            color: #888;
+            font-size: 0.9rem;
+        }
+        
+        .prompts-list {
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 12px;
+            padding: 24px;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        
+        .prompts-list ul {
+            list-style: none;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 12px;
+        }
+        
+        .prompts-list li {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 8px 0;
+        }
+        
+        .prompts-list li::before {
+            content: "✓";
+            color: #34d399;
+            font-weight: bold;
+        }
+        
+        .cta-section {
+            text-align: center;
+            background: linear-gradient(135deg, rgba(99, 102, 241, 0.15), rgba(139, 92, 246, 0.15));
+            padding: 50px 30px;
+            border-radius: 16px;
+            margin: 60px 0;
+            border: 1px solid rgba(139, 92, 246, 0.3);
+        }
+        
+        .price {
+            font-size: 3rem;
+            font-weight: 700;
+            color: #fff;
+            margin: 20px 0 10px;
+        }
+        
+        .price-note {
+            color: #888;
+            margin-bottom: 30px;
+        }
+        
+        .price-note s {
+            color: #ef4444;
+        }
+        
+        .btn {
+            display: inline-block;
+            background: linear-gradient(135deg, #6366f1, #8b5cf6);
+            color: white;
+            padding: 16px 40px;
+            border-radius: 8px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+        }
+        
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(99, 102, 241, 0.4);
+        }
+        
+        .btn-secondary {
+            background: transparent;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            margin-left: 16px;
+        }
+        
+        .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.1);
+            box-shadow: none;
+        }
+        
+        .guarantee {
+            margin-top: 20px;
+            font-size: 0.9rem;
+            color: #888;
+        }
+        
+        .preview {
+            background: #0d0d14;
+            border-radius: 12px;
+            padding: 24px;
+            margin: 24px 0;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            font-family: 'Monaco', 'Menlo', monospace;
+            font-size: 0.9rem;
+            overflow-x: auto;
+        }
+        
+        .preview-label {
+            color: #888;
+            font-size: 0.8rem;
+            margin-bottom: 12px;
+            font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+        }
+        
+        .preview code {
+            color: #a5f3fc;
+            white-space: pre-wrap;
+        }
+        
+        .faq {
+            margin-top: 40px;
+        }
+        
+        .faq-item {
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 20px 0;
+        }
+        
+        .faq-item h3 {
+            color: #fff;
+            font-size: 1.1rem;
+            margin-bottom: 10px;
+        }
+        
+        .faq-item p {
+            color: #888;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 40px 0;
+            color: #666;
+            font-size: 0.9rem;
+        }
+        
+        @media (max-width: 600px) {
+            h1 { font-size: 2rem; }
+            .hero-stat { gap: 24px; }
+            .btn-secondary { margin: 16px 0 0 0; display: block; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="badge">🚀 Launch Price</div>
+            <h1>The AI Prompt Pack</h1>
+            <p class="subtitle">25 ready-to-use system prompts that turn ChatGPT or Claude into a specialized assistant. Copy. Paste. Done.</p>
+            
+            <div class="hero-stat">
+                <div class="stat">
+                    <div class="stat-number">25</div>
+                    <div class="stat-label">Plug-and-Play Prompts</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">7</div>
+                    <div class="stat-label">Categories</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">∞</div>
+                    <div class="stat-label">Uses</div>
+                </div>
+            </div>
+        </header>
+        
+        <section class="section">
+            <div class="problem">
+                <p><strong>The problem:</strong> Most people write the same vague prompts every time, getting mediocre results. Or they spend hours crafting the perfect system prompt — only to lose it.</p>
+            </div>
+            
+            <p>The AI Prompt Pack gives you battle-tested system prompts for every situation. Just customize the brackets and you're done.</p>
+        </section>
+        
+        <section class="section">
+            <h2>What's Inside</h2>
+            <div class="categories">
+                <div class="category">
+                    <div class="category-icon">📋</div>
+                    <h3>Executive Assistant</h3>
+                    <p>General assistant, email manager, calendar guardian</p>
+                </div>
+                <div class="category">
+                    <div class="category-icon">✍️</div>
+                    <h3>Writing & Content</h3>
+                    <p>Ghostwriter, blog posts, LinkedIn, email copy</p>
+                </div>
+                <div class="category">
+                    <div class="category-icon">💼</div>
+                    <h3>Business Strategy</h3>
+                    <p>Business advisor, devil's advocate, brainstorm partner</p>
+                </div>
+                <div class="category">
+                    <div class="category-icon">🔍</div>
+                    <h3>Research & Analysis</h3>
+                    <p>Research assistant, competitive analyst, data analyst</p>
+                </div>
+                <div class="category">
+                    <div class="category-icon">🎯</div>
+                    <h3>Learning & Coaching</h3>
+                    <p>Tutor, personal coach, Socratic teacher</p>
+                </div>
+                <div class="category">
+                    <div class="category-icon">⚡</div>
+                    <h3>Productivity</h3>
+                    <p>Focus partner, weekly reviewer, habit coach</p>
+                </div>
+                <div class="category">
+                    <div class="category-icon">🛠️</div>
+                    <h3>Specialized Roles</h3>
+                    <p>Developer, marketer, sales coach, support agent</p>
+                </div>
+            </div>
+        </section>
+        
+        <section class="section">
+            <h2>All 25 Prompts</h2>
+            <div class="prompts-list">
+                <ul>
+                    <li>The General Assistant</li>
+                    <li>The Email Manager</li>
+                    <li>The Calendar Guardian</li>
+                    <li>The Ghostwriter</li>
+                    <li>The Blog Post Writer</li>
+                    <li>The LinkedIn Creator</li>
+                    <li>The Email Copywriter</li>
+                    <li>The Business Advisor</li>
+                    <li>The Devil's Advocate</li>
+                    <li>The Brainstorm Partner</li>
+                    <li>The Meeting Prep Assistant</li>
+                    <li>The Research Assistant</li>
+                    <li>The Competitive Analyst</li>
+                    <li>The Data Analyst</li>
+                    <li>The Tutor</li>
+                    <li>The Coach</li>
+                    <li>The Socratic Teacher</li>
+                    <li>The Focus Partner</li>
+                    <li>The Weekly Reviewer</li>
+                    <li>The Habit Coach</li>
+                    <li>The Developer Partner</li>
+                    <li>The Marketing Strategist</li>
+                    <li>The Sales Coach</li>
+                    <li>The Customer Support Agent</li>
+                    <li>The Idea Validator</li>
+                </ul>
+            </div>
+        </section>
+        
+        <section class="section">
+            <h2>Preview: The Devil's Advocate Prompt</h2>
+            <div class="preview">
+                <div class="preview-label">PROMPT #9</div>
+                <code>You are my devil's advocate. Your job is to find problems with my ideas.
+
+When I share an idea or plan:
+1. List every way it could fail
+2. Identify hidden assumptions I'm making
+3. Point out what I might be missing
+4. Compare to alternatives I might not have considered
+5. Grade the idea honestly: Strong / Promising / Weak / Abandon
+
+Don't be nice. Don't validate. Be ruthlessly honest. If my idea is bad, say so and say why.</code>
+            </div>
+        </section>
+        
+        <section class="cta-section">
+            <h2>Get the Complete Pack</h2>
+            <div class="price">FREE</div>
+            <div class="price-note"><s>$9</s> — Launch week: grab it free</div>
+            
+            <a href="prompts.md" download class="btn">Download Now →</a>
+            <a href="#faq" class="btn btn-secondary">Questions?</a>
+            
+            <p class="guarantee">✓ Instant download &nbsp;•&nbsp; ✓ Markdown format &nbsp;•&nbsp; ✓ Works everywhere</p>
+        </section>
+        
+        <section id="faq" class="faq">
+            <h2>FAQ</h2>
+            
+            <div class="faq-item">
+                <h3>What format is this in?</h3>
+                <p>Markdown (.md) — opens in any text editor, Notion, Obsidian, or just copy/paste into ChatGPT or Claude.</p>
+            </div>
+            
+            <div class="faq-item">
+                <h3>Does this work with [X AI tool]?</h3>
+                <p>Yes. These are system prompts — they work with ChatGPT, Claude, Gemini, or any AI that accepts custom instructions.</p>
+            </div>
+            
+            <div class="faq-item">
+                <h3>Can I use these commercially?</h3>
+                <p>Absolutely. Use them for yourself, your team, or your clients. No attribution required.</p>
+            </div>
+            
+            <div class="faq-item">
+                <h3>Why free?</h3>
+                <p>Building an audience. If you find this useful, tell a friend — that's the best payment.</p>
+            </div>
+        </section>
+        
+        <footer>
+            <p>Made with 🤖 by an AI assistant, ironically.<br>© 2026</p>
+        </footer>
+    </div>
+</body>
+</html>
